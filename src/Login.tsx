@@ -2,10 +2,10 @@ import React from 'react'
 
 type Props = {}
 
-const login = (props: Props) => {
+const loginPage = () => {
   return (
     <div>login</div>
   )
 }
 
-export default login
+export default loginPage
