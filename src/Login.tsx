@@ -4,7 +4,7 @@ type Props = {}
 
 const LoginPage = () => {
   return (
-    <div>login</div>
+    <div>this is a login page </div>
   )
 }
 
